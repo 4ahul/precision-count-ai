@@ -1,0 +1,29 @@
+[project]
+name = "PrecisionCount-AI"
+version = "1.0.0"
+description = "Professional industrial part counting and measurement system"
+authors = [
+    {name = "Lead Engineer"}
+]
+dependencies = [
+    "opencv-python",
+    "numpy",
+    "scipy",
+    "ultralytics",
+    "python-docx",
+    "black>=26.3.1",
+    "ruff>=0.15.12",
+    "pytest>=9.0.3",
+    "pydantic>=2.13.3",
+    "rich>=15.0.0",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.black]
+line-length = 88
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
